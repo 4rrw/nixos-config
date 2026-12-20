@@ -101,6 +101,7 @@
     gnumake
     nvtopPackages.full
     wl-clipboard
+    just
     # AI agents from https://github.com/numtide/llm-agents.nix, which tracks
     # upstream releases daily where nixpkgs lags weeks behind. Not pkgs.* on
     # purpose -- `nix flake update llm-agents` is what bumps these.
@@ -150,6 +151,7 @@
     inkscape
     audacity
     rnote
+    epiphany
     # other
     ffmpeg-full
     gpu-screen-recorder

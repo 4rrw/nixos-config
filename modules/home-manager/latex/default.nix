@@ -1,21 +1,9 @@
-# texlive env built from a scheme + explicit CTAN packages; tlmgr can't work on a
-# read-only store, so anything missing gets added to the withPackages list below.
+# full TeX Live; tlmgr can't work on a read-only store, so take everything.
 
 { pkgs, ... }:
 {
   home.packages = with pkgs; [
-    (texlive.withPackages (
-      ps: with ps; [
-        scheme-medium
-
-        latexmk # the build driver texlab/vimtex shell out to
-        biber
-        biblatex
-        koma-script
-        pgfplots
-        cm-super # scalable T1 fonts, otherwise PDFs render blurry
-      ]
-    ))
+    texliveFull
 
     texlab # LSP for nvim
     tex-fmt
